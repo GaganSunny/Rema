@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Silkscreen:wght@700&display=swap');
+
+/* #itemList li p:first-child{
+    color: rgb(93, 71, 146); /* Change 'blue' to the desired color 
+} */
+
+
+*{
+    background-color: rgB(17,24,39);
+    color: white;
+}
+.head{
+    font-family: 'Pacifico', cursive;
+    text-align: center;
+    margin-top: 11rem;
+}
+#sch{
+    margin-left: 45;
+    font-size: 1.5rem;
+    background-color: transparent;
+    border: solid aqua;
+    border-radius: 12px;
+    margin-left: 32rem;
+}
+#Add-btn{
+    font-size: 1.4rem;
+    margin-top: -7px;
+}
+/* Add this to your style.css file */
+
+/* Style for list items */
+#itemList ul{
+    margin-bottom: 10px;
+    padding: 10px;
+    /* background-color: #f0f0f0; */
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* text-decoration: none; */
+}
+
+/* Style for the task content */
+#itemList li span {
+    flex: 1;
+    text-decoration: none;
+}
+
+/* Style for the timestamp */
+.timestamp {
+    margin-left: 10px;
+    color: #888;
+    /* color: red; */
+    font-size: 12px;
+}
+#itemList li {
+    margin-bottom: 10px;
+    padding: 10px;
+    /* background-color: #f0f0f0; */
+    border-radius: 5px;
+    display: flex;
+    justify-content:space-around;
+    /* border: solid red; */
+    align-items: center;
+    text-decoration: none; /* Remove underlining */
+}
+
+/* Style for the task content */
+#itemList li span {
+    flex: 1;
+}
+
+/* Style for the timestamp */
+.timestamp {
+    margin-left: 10px;
+    color: #888;
+    /* font-size: 64px; */
+}
+p{
+    font-size: 2rem;
+}
+/* Add this to your style.css file */
+
+/* Style for list items */
+#itemList li {
+    margin-bottom: 10px;
+    padding: 10px;
+    /* background-color: #f0f0f0; */
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none; /* Remove underlining */
+    word-wrap: break-word; /* Wrap long words */
+    font-family: 'Pacifico', cursive;
+}
+
+/* Style for the task content */
+#itemList li span {
+    flex: 1;
+    /* font-size: 20rem; */
+}
+
+/* Style for the timestamp */
+.timestamp {
+    /* margin-left: 700px; */
+    flex: 1;
+    color: #888;
+    font-size: 12px;
+    font-family: 'Silkscreen', sans-serif;
+}
+
+/* Style for the delete button */
+#itemList li button {
+    margin-left: 10px;
+    color: red;
+    background: aqua;
+    border-radius: 1rem;
+}
+#itemList li button:hover {
+    margin-left: 10px;
+    color: aqua;
+    background: red;
+    border-radius: 1rem;
+    font-size: 2rem;
+    cursor: none;
+}
+/* Add this to your style.css file */
+
+/* Style for list items */
+#itemList li {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none; /* Remove underlining */
+    word-wrap: break-word; /* Wrap long words */
+    font-family: 'Pacifico', cursive;
+    transition: opacity 0.3s ease, transform 0.3s ease; /* Fade-out and move-left animation */
+}
